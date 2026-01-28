@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Essentials | Maison Merchant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root { --bg-color: #030303; --text-main: #EAEAEA; --text-muted: #888888; --accent-gold: #D4AF37; --grid-line: rgba(255, 255, 255, 0.08); --font-serif: 'Playfair Display', serif; --font-sans: 'Inter', sans-serif; }
+        body { background-color: var(--bg-color); color: var(--text-main); font-family: var(--font-sans); padding: 4rem 0; line-height: 1.6; }
+        .container { width: 90%; max-width: 800px; margin: 0 auto; }
+        h1 { font-family: var(--font-serif); font-size: 3rem; color: var(--accent-gold); margin-bottom: 0.5rem; }
+        .price-tag { font-size: 1.5rem; color: #fff; margin-bottom: 3rem; display: block; }
+        
+        .section-block { margin-bottom: 4rem; border-bottom: 1px solid var(--grid-line); padding-bottom: 2rem; }
+        h3 { font-size: 1.2rem; text-transform: uppercase; letter-spacing: 2px; color: var(--accent-gold); margin-bottom: 1.5rem; }
+        ul { list-style: none; padding: 0; }
+        li { margin-bottom: 0.8rem; display: flex; gap: 10px; color: #ccc; }
+        li::before { content: "•"; color: var(--accent-gold); }
+        
+        .back-btn { position: fixed; top: 2rem; left: 2rem; color: var(--text-muted); text-transform: uppercase; font-size: 0.8rem; text-decoration: none; border: 1px solid var(--grid-line); padding: 10px 20px; transition: 0.3s; background: rgba(3, 3, 3, 0.9); /* Latar belakang hitam transparan */
+            backdrop-filter: blur(8px);      /* Efek blur mewah */
+            z-index: 999;}
+        .back-btn:hover { border-color: var(--accent-gold); color: var(--accent-gold); }
+
+        .cta-btn { display: block; width: 100%; text-align: center; padding: 1.5rem; background: var(--accent-gold); color: #000; text-transform: uppercase; font-weight: 600; letter-spacing: 1px; text-decoration: none; transition: 0.3s; margin-top: 2rem; }
+        .cta-btn:hover { background: #fff; }
+    </style>
+</head>
+<body>
+
+    <a href="index.html" class="back-btn">← Back to Home</a>
+
+    <div class="container">
+        <h1>The Essentials</h1>
+        <span class="price-tag">IDR 9 - 15 Million</span>
+
+        <div class="section-block">
+            <h3>Suitable For</h3>
+            <p style="color: var(--text-muted);">Emerging brands, startups, and businesses moving online for the first time who need a professional, sales-ready store without complex custom functionality. Perfect for those who want to launch quickly with a solid foundation.</p>
+        </div>
+
+        <div class="section-block">
+            <h3>What Is Included</h3>
+            <ul>
+                <li>Full Shopify store setup</li>
+                <li>Theme configuration and light styling based on the selected template</li>
+                <li>Domain setup & SSL Configuration</li>
+                <li>Business email setup</li>
+                <li>Shipping integration (JNE, J&T, SiCepat via basic configuration)</li>
+                <li>Payment gateway integration (Xendit or Midtrans)</li>
+                <li>Upload of up to 10 collections/categories</li>
+                <li>Upload of up to 20 products (manual upload)</li>
+                <li>Upload of up to 5 content pages (About Us, Contact, FAQ, etc.)</li>
+                <li>Newsletter form setup and social media links</li>
+                <li>Discount and promotion logic setup</li>
+                <li>Basic Google Analytics 4 & Pixel setup</li>
+                <li>Basic redirect setup (404 handling)</li>
+                <li>Bug fixes during the setup process</li>
+                <li>1 revision included</li>
+                <li>2 weeks of free support after website launch</li>
+                <li>Short training session (live or recorded) for admin usage</li>
+            </ul>
+        </div>
+
+        <div class="section-block">
+            <h3>What Is Not Included</h3>
+            <ul>
+                <li>Shopify Monthly Subscription Fees</li>
+                <li>Paid Shopify Theme License (if required)</li>
+                <li>Shopify App Subscriptions</li>
+                <li>Shopify Transaction Fees</li>
+                <li>Payment Gateway Transaction Fees (e.g. Midtrans/Xendit)</li>
+                <li>Domain Name Purchase</li>
+            </ul>
+        </div>
+
+        <div class="section-block" style="border:none;">
+            <h3>Payment Terms</h3>
+            <p style="color: var(--text-muted);">
+                50% Down Payment required to commence the project.<br>
+                50% Final Payment required before store ownership transfer/launch.<br>
+                Payment via Bank Transfer (BCA).
+            </p>
+            <a href="https://wa.me/6285111244099?text=I'm%20ready%20to%20start%20The%20Essentials%20Package" class="cta-btn">Start Project</a>
+        </div>
+    </div>
+</body>
+</html>

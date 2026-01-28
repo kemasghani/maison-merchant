@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-WSBW34H4');</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maison Merchant | Bespoke Shopify Agency</title>
+    <link rel="icon" href="/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    
+    
+
+    <style>
+        /* --- 1. CORE VARIABLES & RESET --- */
+        :root {
+            --bg-color: #030303;
+            --text-main: #EAEAEA;
+            --text-muted: #888888;
+            --accent-gold: #D4AF37;
+            --grid-line: rgba(255, 255, 255, 0.08);
+            --font-serif: 'Playfair Display', serif;
+            --font-sans: 'Inter', sans-serif;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: var(--font-sans);
+            overflow-x: hidden;
+            cursor: none; /* Hides default cursor */
+        }
+
+        /* --- 2. LUXURY ATMOSPHERE --- */
+        
+        /* Aurora Background Animation */
+        .aurora-bg {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            z-index: -1; pointer-events: none;
+            background: radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.03), transparent 60%);
+            animation: pulse-aurora 10s infinite alternate;
+        }
+        @keyframes pulse-aurora {
+            0% { transform: scale(1); opacity: 0.5; }
+            100% { transform: scale(1.2); opacity: 0.8; }
+        }
+
+        /* Custom Cursor */
+        .cursor {
+            display: none;
+            width: 20px; height: 20px;
+            border: 1px solid var(--accent-gold);
+            border-radius: 50%;
+            position: fixed; pointer-events: none; z-index: 9999;
+            transition: transform 0.15s ease-out; mix-blend-mode: difference;
+        }
+        .cursor-dot {
+            width: 4px; height: 4px; background-color: var(--accent-gold);
+            border-radius: 50%; position: fixed; pointer-events: none; z-index: 9999;
+        }
+
+        /* Typography Utilities */
+        h1, h2, h3, h4 { font-family: var(--font-serif); font-weight: 400; }
+        .gold-text { color: var(--accent-gold); font-style: italic; }
+        .container { width: 92%; max-width: 1600px; margin: 0 auto; }
+        a { text-decoration: none; color: inherit; }
+
+        /* --- 3. NAVIGATION --- */
+        nav {
+            padding: 1.5rem 0; position: fixed; width: 100%; top: 0; z-index: 100;
+            backdrop-filter: blur(10px); border-bottom: 1px solid var(--grid-line);
+        }
+        .nav-inner { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.2rem; letter-spacing: 0.05em; text-transform: uppercase; font-weight: 600; }
+        
+        .nav-links { display: flex; gap: 2rem; }
+        .nav-link { 
+            font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; color: var(--text-muted); 
+            transition: color 0.3s; position: relative;
+        }
+        .nav-link:hover { color: var(--text-main); }
+        .nav-link::after {
+            content: ''; position: absolute; bottom: -4px; left: 0; width: 0%; height: 1px; 
+            background: var(--accent-gold); transition: width 0.3s;
+        }
+        .nav-link:hover::after { width: 100%; }
+
+        .avail-badge {
+            font-size: 0.7rem; color: #4ade80; border: 1px solid rgba(74, 222, 128, 0.3);
+            padding: 5px 12px; border-radius: 20px; background: rgba(74, 222, 128, 0.05);
+            display: flex; align-items: center; gap: 6px;
+        }
+        .avail-dot { width: 6px; height: 6px; background: #4ade80; border-radius: 50%; animation: blink 2s infinite; }
+        @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+
+        /* --- 4. HERO SECTION (BENTO GRID LAYOUT) --- */
+        .hero-section {
+            height: 100vh;
+            display: grid;
+            grid-template-rows: 1fr auto;
+            padding-top: 80px; /* Space for Nav */
+        }
+        
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1px 1.5fr 1px 1fr; /* Left | Line | Center | Line | Right */
+            height: 100%;
+            width: 92%; max-width: 1600px; margin: 0 auto;
+            border-left: 1px solid var(--grid-line);
+            border-right: 1px solid var(--grid-line);
+        }
+
+        .v-line { background: var(--grid-line); width: 1px; height: 100%; }
+
+        /* Left Column Content */
+        .col-side {
+            display: flex; flex-direction: column; justify-content: space-between;
+            padding: 2rem;
+        }
+        .stat-block h4 { font-family: var(--font-sans); font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 0.5rem; }
+        .stat-block .val { font-family: var(--font-serif); font-size: 2rem; color: var(--accent-gold); }
+
+        /* Center Column (Main Title) */
+        .col-center {
+            display: flex; flex-direction: column; justify-content: center; align-items: center;
+            text-align: center; padding: 2rem; position: relative;
+        }
+        .hero-eyebrow {
+            font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.3em;
+            color: var(--accent-gold); margin-bottom: 2rem; display: inline-block;
+            border: 1px solid var(--accent-gold); padding: 8px 16px; border-radius: 50px;
+        }
+        .hero-title {
+            font-size: clamp(3rem, 6vw, 6.5rem); line-height: 0.95;
+            margin-bottom: 2rem;
+        }
+        .hero-desc {
+            font-size: 1rem; color: var(--text-muted); max-width: 450px; line-height: 1.6;
+        }
+
+        /* Right Column Content */
+        .tech-stack { display: flex; flex-direction: column; gap: 1rem; align-items: flex-end; }
+        .tech-pill {
+            padding: 8px 16px; border: 1px solid var(--grid-line);
+            border-radius: 4px; font-size: 0.75rem; text-transform: uppercase;
+            color: var(--text-muted); transition: 0.3s; cursor: none;
+        }
+        .tech-pill:hover { border-color: var(--accent-gold); color: var(--accent-gold); }
+
+        /* --- 5. INFINITE MARQUEE --- */
+        .marquee-wrapper {
+            border-top: 1px solid var(--grid-line);
+            border-bottom: 1px solid var(--grid-line);
+            background: #000; padding: 1.5rem 0; overflow: hidden;
+            position: relative;
+        }
+        .marquee-track {
+            display: flex; white-space: nowrap;
+            animation: marquee 20s linear infinite;
+        }
+        .marquee-item {
+            font-family: var(--font-serif); font-size: 1.5rem;
+            color: var(--text-muted); margin: 0 3rem; text-transform: uppercase;
+            font-style: italic; display: flex; align-items: center; gap: 1rem;
+        }
+        .star-icon { color: var(--accent-gold); font-size: 1rem; }
+        @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+        /* --- 6. SERVICES SECTION --- */
+        #services { padding: 8rem 0; }
+        .service-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; margin-top: 4rem; }
+        .service-item {
+            padding: 3rem; border: 1px solid var(--grid-line);
+            background: linear-gradient(180deg, rgba(255,255,255,0.01) 0%, rgba(255,255,255,0) 100%);
+            transition: 0.4s ease;
+            position: relative;
+        }
+        .service-item:hover { border-color: var(--accent-gold); transform: translateY(-5px); }
+        .service-num { font-family: var(--font-serif); font-size: 1.2rem; color: var(--accent-gold); margin-bottom: 1rem; display: block;}
+        .service-title { font-size: 1.8rem; margin-bottom: 1rem; }
+        .service-desc { color: var(--text-muted); line-height: 1.6; }
+
+        /* --- 6.5. PRICING SECTION (IDR) --- */
+        #pricing { padding: 0 0 8rem 0; }
+        .pricing-grid { 
+            display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 4rem; 
+        }
+        .pricing-card {
+            border: 1px solid var(--grid-line); padding: 3rem 2rem;
+            background: #050505; transition: 0.4s ease;
+            display: flex; flex-direction: column;
+        }
+        .pricing-card:hover { border-color: var(--accent-gold); box-shadow: 0 10px 30px rgba(0,0,0,0.5); transform: translateY(-5px); }
+        .p-tier { font-family: var(--font-serif); font-size: 1.5rem; color: var(--accent-gold); font-style: italic; margin-bottom: 0.5rem; }
+        .p-price { font-size: 2.2rem; font-weight: 500; margin-bottom: 1rem; color: var(--text-main); }
+        .p-price span { font-size: 1rem; color: var(--text-muted); font-weight: 300; }
+        .p-desc { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 2rem; line-height: 1.5; min-height: 60px; }
+        
+        .p-features { list-style: none; margin-bottom: auto; }
+        .p-features li { 
+            display: flex; align-items: flex-start; gap: 10px; color: #ccc; margin-bottom: 1rem; font-size: 0.9rem; line-height: 1.4;
+        }
+        .p-check { color: var(--accent-gold); flex-shrink: 0; }
+        
+        .p-btn {
+            margin-top: 2rem; text-align: center; border: 1px solid var(--grid-line); padding: 1rem;
+            text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; transition: 0.3s;
+            color: var(--text-muted);
+        }
+        .pricing-card:hover .p-btn { background: var(--accent-gold); color: #000; border-color: var(--accent-gold); }
+
+
+        /* --- 7. WORKS SECTION --- */
+        #works { padding: 5rem 0; }
+        .work-card { margin-bottom: 8rem; display: block; position: relative; }
+        .work-img-box { width: 100%; height: 70vh; overflow: hidden; position: relative; background: #111; }
+        .work-img { width: 100%; height: 115%; object-fit: cover; filter: grayscale(100%); transition: 0.6s; opacity: 0.8; }
+        .work-card:hover .work-img { filter: grayscale(0%); transform: scale(1.05); opacity: 1; }
+        
+        .work-details { display: flex; justify-content: space-between; align-items: flex-start; margin-top: 1.5rem; border-top: 1px solid var(--grid-line); padding-top: 1rem; }
+        .work-title { font-size: 2.5rem; transition: color 0.3s; }
+        .work-card:hover .work-title { color: var(--accent-gold); }
+        .work-cat { color: var(--accent-gold); font-family: var(--font-sans); text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; }
+
+        /* --- 8. FOOTER & WHATSAPP --- */
+        footer { padding: 8rem 0 4rem 0; text-align: center; border-top: 1px solid #222; }
+        .footer-cta { font-size: clamp(2rem, 6vw, 6rem); font-family: var(--font-serif); margin-bottom: 2rem; color: var(--text-main); }
+        .cta-btn {
+            display: inline-block; border: 1px solid rgba(255,255,255,0.2);
+            padding: 1rem 3rem; border-radius: 50px; text-transform: uppercase;
+            font-size: 0.9rem; letter-spacing: 1px; transition: 0.3s;
+        }
+        .cta-btn:hover { background: var(--accent-gold); border-color: var(--accent-gold); color: #000; }
+
+        /* WhatsApp Wrapper */
+        .wa-wrapper {
+            position: fixed; bottom: 3rem; right: 3rem; z-index: 999;
+            display: flex; align-items: center; justify-content: center;
+        }
+        .wa-link {
+            width: 80px; height: 80px; background: #000; border-radius: 50%;
+            display: flex; justify-content: center; align-items: center;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            box-shadow: 0 0 30px rgba(212, 175, 55, 0.1);
+            position: relative;
+        }
+        .wa-icon { color: var(--accent-gold); width: 30px; z-index: 2; }
+        .wa-text-ring { position: absolute; width: 130px; height: 130px; animation: rotate 15s linear infinite; pointer-events: none; }
+        .wa-text-ring text { font-family: var(--font-sans); font-size: 12px; fill: var(--text-main); letter-spacing: 2px; font-weight: 500; }
+        @keyframes rotate { 100% { transform: rotate(360deg); } }
+
+        /* --- 9. RESPONSIVE --- */
+        @media (max-width: 1024px) {
+            .hero-grid { grid-template-columns: 1fr; border: none; }
+            .v-line, .col-side { display: none; } /* Hide complicated side cols on mobile */
+            .col-center { padding: 6rem 1.5rem; border-bottom: 1px solid var(--grid-line); }
+            .service-list { grid-template-columns: 1fr; }
+            .pricing-grid { grid-template-columns: 1fr; } /* Stack pricing on mobile */
+            .marquee-item { font-size: 1.2rem; margin: 0 1.5rem; }
+            .wa-wrapper { bottom: 1.5rem; right: 1.5rem; transform: scale(0.85); }
+            .work-title { font-size: 1.8rem; }
+            .work-details { flex-direction: column; gap: 1rem; }
+            .nav-links { display: none; } /* Hide nav links on mobile */
+        }
+        /* ... existing pricing styles ... */
+
+        .p-actions { 
+            margin-top: auto; 
+            display: flex; 
+            flex-direction: column; 
+            gap: 1rem; 
+        }
+
+        .details-btn {
+            text-align: center; 
+            font-size: 0.75rem; 
+            text-transform: uppercase; 
+            letter-spacing: 1px;
+            color: var(--text-muted); 
+            padding: 0.5rem; 
+            border-bottom: 1px solid transparent;
+            transition: 0.3s; 
+            width: fit-content; 
+            margin: 0 auto;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .details-btn svg {
+            transition: transform 0.3s ease;
+        }
+        .details-btn:hover svg {
+            transform: translateX(5px);
+            stroke: var(--accent-gold);
+        }
+
+        .details-btn { 
+            color: var(--text-main); 
+            border-bottom: 1px solid var(--accent-gold); 
+        }
+
+        .p-btn {
+            /* Ensure display: block is set on your existing button */
+            display: block; 
+        }
+        /* Badge Style */
+        .popular-badge {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--accent-gold);
+            color: #000;
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            padding: 6px 16px;
+            border-radius: 50px;
+            letter-spacing: 1px;
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+            z-index: 10;
+            border: 1px solid #fff;
+            white-space: nowrap;
+            animation: glow-pulse 3s infinite alternate;
+        }
+
+        @keyframes glow-pulse {
+            0% { box-shadow: 0 0 10px rgba(212, 175, 55, 0.2); }
+            100% { box-shadow: 0 0 25px rgba(212, 175, 55, 0.6), 0 0 10px rgba(255,255,255,0.4); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="aurora-bg"></div>
+    
+    <div class="cursor"></div>
+    <div class="cursor-dot"></div>
+
+    <nav>
+        <div class="container nav-inner">
+            <div class="logo">Maison Merchant</div>
+            <div class="nav-links">
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#works" class="nav-link">Works</a>
+            </div>
+            <div class="avail-badge">
+                <div class="avail-dot"></div>
+                <span>Limited Availability</span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="hero-grid">
+            
+            <div class="col-side">
+                <div class="stat-block">
+                    <h4>Headquarters</h4>
+                    <span style="color: #fff; font-size: 1.1rem;">Bali, Indonesia</span>
+                </div>
+                <div class="stat-block">
+                    <h4>Client Revenue</h4>
+                    <span class="val">$50M+</span>
+                </div>
+                <div class="stat-block">
+                    <h4>Avg. Uplift</h4>
+                    <span class="val">+45%</span>
+                </div>
+            </div>
+
+            <div class="v-line"></div> <div class="col-center">
+                <span class="hero-eyebrow">Shopify Plus Experts</span>
+                <h1 class="hero-title">
+                    We Build <br> <span class="gold-text">Digital Empires.</span>
+                </h1>
+                <p class="hero-desc">
+                    Maison Merchant engineers high-velocity e-commerce experiences. We combine luxury aesthetics with ruthless performance optimization for global brands.
+                </p>
+                <div style="margin-top: 3rem; opacity: 0.6">
+                     <svg width="24" height="40" viewBox="0 0 24 40" fill="none" stroke="#fff" stroke-width="1.5">
+                        <rect x="1" y="1" width="22" height="38" rx="11"/>
+                        <circle cx="12" cy="12" r="2" fill="#D4AF37" stroke="none">
+                            <animate attributeName="cy" from="12" to="28" dur="1.5s" repeatCount="indefinite"/>
+                        </circle>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="v-line"></div> <div class="col-side" style="align-items: flex-end; text-align: right;">
+                <div class="stat-block">
+                    <h4>Technical Stack</h4>
+                </div>
+                <div class="tech-stack">
+                    <div class="tech-pill">Liquid Core</div>
+                    <div class="tech-pill">Theme 2.0</div>
+                    <div class="tech-pill">Metaobjects</div>
+                    <div class="tech-pill">Shopify Functions</div>
+                    <div class="tech-pill">Checkout Ext.</div>
+                    <div class="tech-pill">GSAP Anim</div>
+                </div>
+                <div class="stat-block" style="margin-top: auto;">
+                    <h4>Trusted By</h4>
+                    <span style="color: #fff;">Erigo • Treelogy • Minuman</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="marquee-wrapper">
+            <div class="marquee-track">
+                <div class="marquee-item"><span class="star-icon">★</span> PREMIUM SHOPIFY DEVELOPMENT</div>
+                <div class="marquee-item"><span class="star-icon">★</span> CONVERSION RATE OPTIMIZATION</div>
+                <div class="marquee-item"><span class="star-icon">★</span> SPEED ENGINEERING</div>
+                <div class="marquee-item"><span class="star-icon">★</span> SEO DOMINANCE</div>
+                <div class="marquee-item"><span class="star-icon">★</span> PREMIUM SHOPIFY DEVELOPMENT</div>
+                <div class="marquee-item"><span class="star-icon">★</span> CONVERSION RATE OPTIMIZATION</div>
+                <div class="marquee-item"><span class="star-icon">★</span> SPEED ENGINEERING</div>
+                <div class="marquee-item"><span class="star-icon">★</span> SEO DOMINANCE</div>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <section id="services">
+            <div class="container">
+                <h2 style="font-size: 2.5rem; margin-bottom: 2rem;">Core Competencies</h2>
+                <div style="width: 100%; height: 1px; background: var(--grid-line);"></div>
+                
+                <div class="service-list">
+                    <div class="service-item">
+                        <span class="service-num">01.</span>
+                        <h3 class="service-title">Bespoke Development</h3>
+                        <p class="service-desc">Custom Liquid coding, private apps, and scalable architecture designed for high-volume stores. We don't rely on templates; we build assets.</p>
+                    </div>
+                    <div class="service-item">
+                        <span class="service-num">02.</span>
+                        <h3 class="service-title">Speed Engineering</h3>
+                        <p class="service-desc">Sub-second load times and perfect Core Web Vitals to maximize SEO and UX. Performance directly impacts your bottom line.</p>
+                    </div>
+                    <div class="service-item">
+                        <span class="service-num">03.</span>
+                        <h3 class="service-title">CRO Strategy</h3>
+                        <p class="service-desc">Data-driven design adjustments that turn visitors into loyal, high-value customers. Every pixel is optimized for revenue.</p>
+                    </div>
+                    <div class="service-item">
+                        <span class="service-num">04.</span>
+                        <h3 class="service-title">SEO & Visibility</h3>
+                        <p class="service-desc">Dominating search rankings for high-intent e-commerce keywords. We build organic traffic structures that convert.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing">
+            <div class="container">
+                <h2 style="font-size: 2.5rem; margin-bottom: 0rem;">Partnership Tiers</h2>
+                <div style="width: 100%; height: 1px; background: var(--grid-line);"></div>
+                
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <span class="p-tier">The Essentials</span>
+                        <div class="p-price"><span style="font-size: 1rem; color: #D4AF37;">IDR</span> 9 - 15<span style="font-size: 1.2rem;"> Mill</span></div>
+                        <p class="p-desc">A rapid-deployment structure for emerging brands. We launch a professional, sales-ready storefront built on a premium Theme 2.0 foundation.</p>
+                        
+                        <ul class="p-features">
+                            <li><span class="p-check">✓</span> Premium Theme 2.0 Configuration</li>
+                            <li><span class="p-check">✓</span> Mobile-First UX Architecture</li>
+                            <li><span class="p-check">✓</span> Local Payment & Shipping Setup</li>
+                            <li><span class="p-check">✓</span> Essential App Stack Installation</li>
+                            <li><span class="p-check">✓</span> Basic SEO & Site Indexing</li>
+                            <li><span class="p-check">✓</span> Merchant Admin Training</li>
+                        </ul>
+                        <div class="p-actions">
+                            <a href="package1.html" class="details-btn">
+                                View Full Details
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                            <a href="https://wa.me/6285111244099?text=I'm%20interested%20in%20The%20Essentials%20package%20(9-15M)" class="p-btn">Select Package</a>
+                        </div>
+                    </div>
+
+                    <div class="pricing-card" style="border-color: rgba(212, 175, 55, 0.5); position: relative;">
+    
+                        <div class="popular-badge">Most Popular</div>
+                        
+                        <span class="p-tier">The Growth</span>
+                        <div class="p-price"><span style="font-size: 1rem; color: #D4AF37;">IDR</span> 15 - 25<span style="font-size: 1.2rem;"> Mill</span></div>
+                        <p class="p-desc">For brands requiring unique visual identity. Custom code to maximize conversion rates.</p>
+                        
+                        <ul class="p-features">
+                            <li><span class="p-check">✓</span> Custom Liquid Section Development</li>
+                            <li><span class="p-check">✓</span> Brand Identity & Visual Immersion</li>
+                            <li><span class="p-check">✓</span> Seamless Product/Data Migration</li>
+                            <li><span class="p-check">✓</span> Core Web Vitals Performance Tuning</li>
+                            <li><span class="p-check">✓</span> Conversion-Focused Layout Strategy</li>
+                            <li><span class="p-check">✓</span> 2 Weeks Post-Launch Hypercare</li>
+                        </ul>
+
+                        <div class="p-actions">
+                            <a href="package2.html" class="details-btn">
+                                View Full Details
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                            <a href="https://wa.me/6285111244099?text=I'm%20interested%20in%20The%20Growth%20package%20(15-25M)" class="p-btn" style="background:var(--accent-gold); color:#000; border-color:var(--accent-gold);">Start Project</a>
+                        </div>
+                    </div>
+
+                    <div class="pricing-card">
+                        <span class="p-tier">The Flagship</span>
+                        <div class="p-price"><span style="font-size: 1rem; color: #D4AF37;">IDR</span> 25 - 40<span style="font-size: 1.2rem;"> Mill+</span></div>
+                        <p class="p-desc">The "Maison" standard. A fully bespoke digital experience engineered for high volume, complex data structures, and market dominance.</p>
+                        
+                        <ul class="p-features">
+                            <li><span class="p-check">✓</span> Bespoke Interface Design (Figma to Code)</li>
+                            <li><span class="p-check">✓</span> Complex Metafields & Metaobjects Architecture</li>
+                            <li><span class="p-check">✓</span> Advanced Checkout Extensibility</li>
+                            <li><span class="p-check">✓</span> Technical SEO & Schema Markup Deep-Dive</li>
+                            <li><span class="p-check">✓</span> 3rd Party API/ERP Integrations</li>
+                            <li><span class="p-check">✓</span> 30-Day Priority Support & Monitoring</li>
+                        </ul>
+                        <div class="p-actions">
+                            <a href="package3.html" class="details-btn">
+                                View Full Details
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                            <a href="https://wa.me/6285111244099?text=I'm%20interested%20in%20The%20Flagship%20package%20(25-40M)" class="p-btn">SELECT PACKAGE</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="works">
+            <div class="container">
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Selected Works</h2>
+                <p style="color: var(--text-muted); margin-bottom: 4rem;">A curation of high-performance commerce.</p>
+                
+                <div id="project-container"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-cta">Ready to scale?</div>
+            <a href="https://wa.me/6285111244099" class="cta-btn">Start Consultation</a>
+            <div style="margin-top: 5rem; color: #444; font-size: 0.8rem;">
+                &copy; 2026 Maison Merchant. Bali, Indonesia.
+            </div>
+        </div>
+    </footer>
+
+    <div class="wa-wrapper">
+        <a href="https://wa.me/6285111244099?text=Hi%20Maison%20Merchant,%20I'm%20interested%20in%20scaling%20my%20Shopify%20store." target="_blank" class="wa-link">
+            <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382C17.112 14.202 15.344 13.332 15.013 13.193C14.682 13.054 14.441 12.984 14.2 13.344C13.96 13.704 13.27 14.514 13.06 14.754C12.85 14.994 12.64 15.024 12.28 14.844C11.92 14.664 10.76 14.284 9.384 13.058C8.293 12.087 7.557 10.887 7.347 10.527C7.137 10.167 7.324 9.973 7.504 9.794C7.665 9.633 7.863 9.374 8.043 9.164C8.223 8.954 8.283 8.804 8.403 8.564C8.523 8.324 8.463 8.114 8.373 7.934C8.283 7.754 7.563 5.984 7.263 5.264C6.971 4.569 6.674 4.665 6.444 4.665C6.229 4.66 6.012 4.66 5.792 4.66C5.552 4.66 5.162 4.75 4.832 5.11C4.502 5.47 3.572 6.34 3.572 8.11C3.572 9.88 4.862 11.59 5.042 11.83C5.222 12.07 7.59 15.722 11.215 17.288C13.84 18.421 14.383 18.197 14.863 18.152C15.748 18.069 16.666 17.589 16.929 16.851C17.192 16.113 17.192 15.483 17.112 15.348C17.032 15.213 16.832 15.132 16.472 14.952H17.472 14.382Z"/></svg>
+            <div class="wa-text-ring">
+                <svg viewBox="0 0 100 100" width="130" height="130">
+                    <path id="circlePath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="transparent" />
+                    <text><textPath xlink:href="#circlePath" startOffset="0%">• START PROJECT • CONTACT US</textPath></text>
+                </svg>
+            </div>
+        </a>
+    </div>
+
+    <script>
+        // --- 1. PROJECT DATA ---
+        const projects = [
+            { 
+                title: 'ERIGO', 
+                cat: 'Fashion & Streetwear', 
+                desc: 'Scalable infrastructure handling massive concurrent traffic.', 
+                stat: '100k+ Live Users',
+                img: 'https://images.unsplash.com/photo-1523398002811-999ca8dec234?q=80&w=2600&auto=format&fit=crop', 
+                link: 'https://erigostore.co.id' 
+            },
+            { 
+                title: 'Minuman.com', 
+                cat: 'F&B E-commerce', 
+                desc: 'Custom inventory management and age-verification systems.', 
+                stat: '5,000+ SKU Sync',
+                img: 'https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?q=80&w=2670&auto=format&fit=crop', 
+                link: 'https://minuman.com' 
+            },
+            { 
+                title: 'Uniland Sleep', 
+                cat: 'Home & Living', 
+                desc: 'Digital transformation focused on trust-building.', 
+                stat: '2x Revenue',
+                img: './uniland.webp', 
+                link: 'https://unilandsleep.id/' 
+            },
+            { 
+                title: 'Friends of Sally', 
+                cat: 'Kids & Baby', 
+                desc: 'Mobile-first UX optimization for maternal shopping.', 
+                stat: '45% Mobile CR',
+                img: 'https://images.unsplash.com/photo-1519689680058-324335c77eba?q=80&w=2670&auto=format&fit=crop', 
+                link: 'https://friendsofsally.com' 
+            },
+            { 
+                title: 'Diana Intimates', 
+                cat: 'Apparel', 
+                desc: 'Elevated brand aesthetic with seamless navigation.', 
+                stat: '-30% Bounce Rate',
+                img: 'https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=2670&auto=format&fit=crop', 
+                link: 'https://dianaintimates.com/' 
+            },
+            { 
+                title: 'Treelogy', 
+                cat: 'Beauty & Skincare', 
+                desc: 'High-performance storefront emphasizing visual storytelling.', 
+                stat: '0.8s Page Speed',
+                img: './treelogy.webp', 
+                link: 'https://treelogy.com' 
+            }
+        ];
+
+        // --- 2. RENDER PROJECTS ---
+        const container = document.getElementById('project-container');
+        projects.forEach(p => {
+            const el = document.createElement('a');
+            el.className = 'work-card'; 
+            el.href = p.link; 
+            el.target = "_blank";
+            el.innerHTML = `
+                <div class="work-img-box"><img src="${p.img}" class="work-img" alt="${p.title}"></div>
+                <div class="work-details">
+                    <div>
+                        <h3 class="work-title">${p.title}</h3>
+                        <span class="work-cat">${p.cat}</span>
+                    </div>
+                    <div style="text-align:right">
+                        <span style="color: #D4AF37; display:block; margin-bottom:5px;">${p.stat}</span>
+                        <p style="color:#888; font-size:0.9rem;">${p.desc}</p>
+                    </div>
+                </div>`;
+            container.appendChild(el);
+        });
+
+        // --- 3. ANIMATIONS & SETUP ---
+        
+        // Initialize Smooth Scroll
+        const lenis = new Lenis({
+            duration: 1.2,
+            easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t))
+        });
+        function raf(time) { lenis.raf(time); requestAnimationFrame(raf); }
+        requestAnimationFrame(raf);
+
+        // Register GSAP
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Hero Sequence
+        const tl = gsap.timeline();
+        tl.from(".col-side div", { opacity: 0, x: -20, duration: 1, stagger: 0.1, ease: "power3.out" })
+          .from(".v-line", { scaleY: 0, transformOrigin: "top", duration: 1, stagger: 0.2 }, "-=1")
+          .from(".hero-title", { opacity: 0, y: 50, duration: 1.2, ease: "power4.out" }, "-=0.8")
+          .from(".hero-desc", { opacity: 0, duration: 1 }, "-=0.8")
+          .from(".marquee-wrapper", { opacity: 0, y: 20, duration: 1 }, "-=0.8");
+
+        // Service Hover Effects
+        gsap.utils.toArray('.service-item').forEach(item => {
+            item.addEventListener('mouseenter', () => {
+                gsap.to(item, { backgroundColor: "rgba(255,255,255,0.03)", duration: 0.3 });
+            });
+            item.addEventListener('mouseleave', () => {
+                gsap.to(item, { backgroundColor: "rgba(255,255,255,0.00)", duration: 0.3 });
+            });
+            // Reveal on scroll
+            gsap.from(item, {
+                scrollTrigger: { trigger: item, start: "top 90%" },
+                y: 30, opacity: 0, duration: 0.8
+            });
+        });
+
+        // PRICING REVEAL
+        gsap.utils.toArray('.pricing-card').forEach((card, i) => {
+             gsap.from(card, {
+                scrollTrigger: { trigger: card, start: "top 90%" },
+                y: 30, opacity: 0, duration: 0.8, delay: i * 0.1
+            });
+        });
+
+        // Parallax Effect for Works
+        gsap.utils.toArray('.work-img-box').forEach(box => {
+            gsap.to(box.querySelector('img'), {
+                yPercent: 15,
+                ease: "none",
+                scrollTrigger: {
+                    trigger: box,
+                    start: "top bottom",
+                    end: "bottom top",
+                    scrub: true
+                }
+            });
+        });
+
+        // --- 4. CUSTOM CURSOR LOGIC ---
+        const cursor = document.querySelector('.cursor');
+        const dot = document.querySelector('.cursor-dot');
+        
+        // Move cursor
+        window.addEventListener('mousemove', e => {
+            gsap.to(cursor, { x: e.clientX - 10, y: e.clientY - 10, duration: 0.15 });
+            gsap.to(dot, { x: e.clientX - 2, y: e.clientY - 2, duration: 0.1 });
+        });
+
+        // Hover interactions
+        const interactables = document.querySelectorAll('a, .service-item, .tech-pill, .pricing-card, .p-btn');
+        interactables.forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                gsap.to(cursor, { scale: 3, opacity: 0.5, duration: 0.3 });
+            });
+            el.addEventListener('mouseleave', () => {
+                gsap.to(cursor, { scale: 1, opacity: 1, duration: 0.3 });
+            });
+        });
+
+    </script>
+</body>
+</html>
